@@ -1,8 +1,14 @@
 # branch management
+## clone repo
 after clone the repo, do `git checkout -b dev-[yourname]`
 
 for example, `git checkout -b dev-luke`
 
-after completing the work, please create a pull request to the main branch, please do not directly push to the main branch
+## push commits
+
+after completing the work in your own branch, please do 
+`git pull` and `git merge master`
+
+then `git push`, please create a pull request to the main branch, do not directly push to the main branch
 
 
