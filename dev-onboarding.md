@@ -13,3 +13,5 @@ https://www.youtube.com/watch?v=Z3SYDTMP3ME&ab_channel=AWSTrainingCenter
 Serverless tutorial
 
 https://www.youtube.com/watch?v=LXB2Nv9ygQc&ab_channel=Serverless
+
+redux
