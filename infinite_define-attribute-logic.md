@@ -10,10 +10,10 @@ STR, INT, DEX, CON
 
 ## Combat Attributes
 HP, MP, ATK, DEF, AIM, EVD, SPD
-* Health Points 血量
-* Magic Points 魔力: Consumed when you cast a spell
-* Attack power 伤害: Normally determines the damage you do when you hit the enemy
-* Defence 防御: Reduces the amount of physical (non-magical) damage done to you
-* Aim 命中率: Accuracy. Affects whether or not you miss your target
-* Evasion 躲避: Affects whether or not you dodge the enemy's attack. 
-* Speed 速度: affects how fast your ready-meter fills up.
+* HP(Health Points 血量)
+* MP(Magic Points 魔力): consumed when you cast a spell
+* ATK(Attack power 伤害): normally determines the damage you do when you hit the enemy
+* DEF(Defence 防御): reduces the amount of physical (non-magical) damage done to you
+* AIM(Aim 命中率): accuracy. Affects whether or not you miss your target
+* EVD(Evasion 躲避): affects whether or not you dodge the enemy's attack. 
+* SPD(Speed 速度): affects how fast ready-meter fills up.
