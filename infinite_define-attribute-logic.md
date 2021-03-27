@@ -1,5 +1,6 @@
 ## Base Attributes
 STR, INT, DEX, CON
+
 | Base Attr            | Impact                  |
 | -------------------- |:-----------------------:|
 | STR(Strength 力量)    | atk, aim, evd, spd      |
@@ -17,3 +18,13 @@ HP, MP, ATK, DEF, AIM, EVD, SPD
 * AIM(Aim 命中率): accuracy. Affects whether or not you miss your target
 * EVD(Evasion 躲避): affects whether or not you dodge the enemy's attack. 
 * SPD(Speed 速度): affects how fast ready-meter fills up.
+
+
+## Race
+Human, Orc, Elf
+
+| Race          | Impact                  |
+| --------------|:-----------------------:|
+| Human(人类)    |                         |
+| Orc(兽人)      | STR ↑ DEX ↓             |
+| Elf(精灵)      | INT ↑ CON ↓             |
